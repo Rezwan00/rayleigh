@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rayleigh Research — Deep High-Frequency Trading</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">RR<span> Research</span></a>
+
+    <div class="nav-links">
+      <a href="#platform">Platform</a>
+      <a href="#services">Services</a>
+      <a href="#algostakes">AlgoStakes</a>
+      <a href="#careers">Careers</a>
+    </div>
+
+    <a href="mailto:info@rayleigh.re" class="nav-cta">Request Access</a>
+
+    <button class="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+
+    <div class="hero-chart">
+  <svg viewBox="0 0 900 420" preserveAspectRatio="none">
+    <polyline
+      class="chart-line"
+      points="0,300 80,260 150,280 230,180 310,210 400,120 480,160 560,90 650,130 740,70 820,110 900,40"
+    />
+    <polyline
+      class="chart-line chart-line-secondary"
+      points="0,340 90,320 180,260 260,290 350,210 430,240 520,170 610,190 700,120 790,150 900,90"
+    />
+  </svg>
+</div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+    <div class="hero-tag">AlgoStakes® — DHFT Platform</div>
+
+    <h1 class="hero-h1">Trading at the <em>Speed of</em> Machines</h1>
+
+    <p class="hero-sub">
+      Rayleigh Research has engineered a highly scalable simulation and best execution architecture for deep high-frequency trading.
+      Our SaaS platform AlgoStakes® redefines what's possible at ultra-high frequency.
+    </p>
+
+    <div class="hero-actions">
+      <a href="mailto:info@rayleigh.re" class="btn-primary">Request Quant Access</a>
+      <a href="#platform" class="btn-outline">Explore Platform</a>
+    </div>
+
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <div class="ticker-item"><span class="dot"></span> Deep High-Frequency Trading</div>
+        <div class="ticker-item"><span class="dot"></span> L3 MBO Order-Book Reconstruction</div>
+        <div class="ticker-item"><span class="dot"></span> Market Making · CEX &amp; DEX</div>
+        <div class="ticker-item"><span class="dot"></span> Best Execution Engine</div>
+        <div class="ticker-item"><span class="dot"></span> Multivariate Strategy Support</div>
+        <div class="ticker-item"><span class="dot"></span> Fund Optimization · Dynamic Automation</div>
+
+        <div class="ticker-item"><span class="dot"></span> Deep High-Frequency Trading</div>
+        <div class="ticker-item"><span class="dot"></span> L3 MBO Order-Book Reconstruction</div>
+        <div class="ticker-item"><span class="dot"></span> Market Making · CEX &amp; DEX</div>
+        <div class="ticker-item"><span class="dot"></span> Best Execution Engine</div>
+        <div class="ticker-item"><span class="dot"></span> Multivariate Strategy Support</div>
+        <div class="ticker-item"><span class="dot"></span> Fund Optimization · Dynamic Automation</div>
+      </div>
+    </div>
+  </section>
+
+  <!--Raylieght chart-->
+<section id="rayleigh-section">
+ 
+  <!-- Header -->
+  <div class="reveal">
+    <div class="section-label">The Rayleigh Criterion</div>
+    <h2 class="section-h2">Resolving Markets at the <em>Limits of Precision</em></h2>
+    <p class="rayleigh-intro">
+      Lord Rayleigh's criterion defines the minimum angular separation at which two signals can be distinguished as distinct — the fundamental limit of resolution. Rayleigh Research applies this principle to market microstructure: resolving price signals, order flow, and execution opportunities at a granularity that standard systems cannot perceive.
+    </p>
+  </div>
+ 
+  <!-- Signal resolution canvas + explanation -->
+  <div class="criterion-wrap">
+ 
+    <div class="canvas-card reveal">
+      <div class="canvas-label">
+        <span class="status-dot"></span>
+        Live signal resolution — Rayleigh criterion
+      </div>
+      <canvas id="rayleighCanvas" height="260"></canvas>
+      <div style="display:flex;gap:2rem;margin-top:1.2rem;">
+        <div style="display:flex;align-items:center;gap:0.5rem;font-size:0.62rem;letter-spacing:0.14em;color:var(--muted);text-transform:uppercase;">
+          <span style="display:block;width:24px;height:2px;background:#8ea0b5;opacity:0.5;"></span>
+          Standard
+        </div>
+        <div style="display:flex;align-items:center;gap:0.5rem;font-size:0.62rem;letter-spacing:0.14em;color:var(--accent);text-transform:uppercase;">
+          <span style="display:block;width:24px;height:2px;background:var(--accent);"></span>
+          DHFT resolved
+        </div>
+        <div style="display:flex;align-items:center;gap:0.5rem;font-size:0.62rem;letter-spacing:0.14em;color:#ff6b6b;text-transform:uppercase;">
+          <span style="display:block;width:24px;height:2px;background:#ff6b6b;opacity:0.7;"></span>
+          Signal A · B
+        </div>
+      </div>
+ 
+      <!-- Slider — lives directly under the canvas -->
+      <div style="margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--border);">
+        <div style="font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--muted);margin-bottom:0.9rem;">Resolution slider</div>
+        <div style="display:flex;align-items:center;gap:1rem;">
+          <span style="font-size:0.65rem;color:var(--muted);">Unresolved</span>
+          <input type="range" id="sepSlider" min="10" max="90" value="30"
+            style="flex:1;accent-color:#ffcc00;cursor:pointer;">
+          <span style="font-size:0.65rem;color:var(--accent);">Resolved</span>
+        </div>
+        <p style="font-size:0.68rem;color:var(--muted);margin-top:0.7rem;letter-spacing:0.08em;">
+          Drag to see how signal separation changes resolution — the moment two events become distinguishable.
+        </p>
+      </div>
+    </div>
+ 
+    <div class="reveal" style="display:flex;flex-direction:column;gap:1.5rem;">
+ 
+      <div style="padding:1.8rem;border:1px solid var(--border);background:var(--card);position:relative;">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(255,204,0,0.4),transparent);"></div>
+        <div style="font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--muted);margin-bottom:0.8rem;">What the visual shows</div>
+        <p style="font-size:0.8rem;line-height:1.85;color:var(--muted);">
+          The <strong style="color:var(--text);">two red peaks</strong> are separate market signals — distinct price events or order flow patterns. A standard system sees only the blurred overlap (gray). The DHFT engine resolves them as distinct, actionable opportunities (gold).
+        </p>
+      </div>
+ 
+      <div style="padding:1.8rem;border:1px solid var(--border);background:var(--card);position:relative;">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(255,204,0,0.4),transparent);"></div>
+        <div style="font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--muted);margin-bottom:0.8rem;">Why this matters</div>
+        <p style="font-size:0.8rem;line-height:1.85;color:var(--muted);">
+          At ultra-high frequency, the gap between signals collapses to <strong style="color:var(--accent);">microseconds</strong>. Systems that cannot resolve this boundary treat two separate trades as one event — misread order flow, missprice liquidity, and leak alpha. AlgoStakes® operates below this limit.
+        </p>
+      </div>
+ 
+    </div>
+  </div>
+ 
+  <!-- Execution comparison -->
+  <div style="margin-top:1.5rem;" class="reveal">
+    <div class="section-label" style="margin-bottom:1rem;">Execution reality</div>
+    <p style="font-size:0.8rem;color:var(--muted);max-width:60ch;">The same trade. The same market. The difference is resolution — and resolution is the product.</p>
+  </div>
+ 
+  <div class="exec-grid reveal">
+    <div class="exec-card">
+      <span class="exec-tag standard">Standard HFT</span>
+      <div class="exec-title">Blurred Execution</div>
+      <p class="exec-desc">Signals arrive merged. The system acts on an aggregate reading — missing the distinction between two separate order flow events. Slippage accumulates. Inventory risk rises.</p>
+      <div class="exec-metric">
+        <span class="exec-metric-val bad" id="std-slip">8.4</span>
+        <span class="exec-metric-label">bps avg slippage</span>
+      </div>
+      <div class="exec-bars">
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Signal clarity</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill bad" id="bar-std-clarity" style="width:0%"></div></div>
+        </div>
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Fill quality</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill bad" id="bar-std-fill" style="width:0%"></div></div>
+        </div>
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Event resolution</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill bad" id="bar-std-res" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="exec-card dhft">
+      <span class="exec-tag dhft-tag">AlgoStakes® DHFT</span>
+      <div class="exec-title">Resolved Execution</div>
+      <p class="exec-desc">Full-depth L3 MBO order-book reconstruction resolves each event independently. Microsecond-level signal separation allows the engine to act on each opportunity with precision.</p>
+      <div class="exec-metric">
+        <span class="exec-metric-val good" id="dhft-slip">0.3</span>
+        <span class="exec-metric-label">bps avg slippage</span>
+      </div>
+      <div class="exec-bars">
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Signal clarity</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill good" id="bar-dhft-clarity" style="width:0%"></div></div>
+        </div>
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Fill quality</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill good" id="bar-dhft-fill" style="width:0%"></div></div>
+        </div>
+        <div class="exec-bar-row">
+          <span class="exec-bar-label">Event resolution</span>
+          <div class="exec-bar-track"><div class="exec-bar-fill good" id="bar-dhft-res" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- Rayleigh definition -->
+  <div class="rayleigh-quote reveal">
+    <div class="rq-formula">θ = 1.22 · λ / D</div>
+    <p class="rq-text">
+      The Rayleigh criterion — originally defined for optical systems — states that two point sources are just resolvable when the central maximum of one coincides with the first minimum of the other. <strong>Rayleigh Research applies this principle to market microstructure:</strong> the engine resolves order flow, price signals, and liquidity events at the minimum possible separation — the boundary where two market events become distinguishable, and alpha becomes extractable.
+    </p>
+  </div>
+ 
+</section>
+
+  <!-- STATS -->
+  <section id="stats">
+    <div class="stat-block reveal">
+      <div class="stat-num">L3<span class="stat-unit"> MBO</span></div>
+      <div class="stat-label">Full-Depth Order Book</div>
+    </div>
+
+    <div class="stat-block reveal">
+      <div class="stat-num">μs<span class="stat-unit"> Latency</span></div>
+      <div class="stat-label">Ultra-High Frequency Execution</div>
+    </div>
+
+    <div class="stat-block reveal">
+      <div class="stat-num">CEX<span class="stat-unit"> + DEX</span></div>
+      <div class="stat-label">Multi-Exchange Coverage</div>
+    </div>
+
+    <div class="stat-block reveal">
+      <div class="stat-num">∞<span class="stat-unit"> Scale</span></div>
+      <div class="stat-label">Highly Scalable Architecture</div>
+    </div>
+  </section>
+
+  <!-- PLATFORM -->
+  <section id="platform">
+    <div class="platform-grid">
+      <div class="platform-text reveal">
+        <div class="section-label">Core Technology</div>
+        <h2 class="section-h2">Proprietary<br><em>Simulation</em><br>Engine</h2>
+
+        <p class="platform-desc">
+          Our machine learning–powered simulation engine reconstructs the full-depth L3 MBO order book with unmatched fidelity.
+          This enables strategy optimality across even complex multivariate models at ultra-high frequency — where milliseconds define competitive edge.
+        </p>
+
+        <p class="platform-desc">
+          The architecture is built for institutional-grade scale, supporting simultaneous strategy execution, real-time analysis, and best-in-class reporting.
+        </p>
+
+        <span class="platform-badge">AlgoStakes® SaaS Platform</span>
+      </div>
+
+      <div class="reveal">
+        <div class="orderbook" id="ob">
+          <div class="ob-header">
+            <span>Price (USDT)</span>
+            <span>Size</span>
+            <span>Total</span>
+          </div>
+
+          <div class="ob-row ask"><div class="bar" style="width:42%"></div><span class="price">67,482.50</span><span>0.8821</span><span>59.52</span></div>
+          <div class="ob-row ask"><div class="bar" style="width:31%"></div><span class="price">67,475.00</span><span>1.2040</span><span>81.23</span></div>
+          <div class="ob-row ask"><div class="bar" style="width:55%"></div><span class="price">67,468.25</span><span>0.4150</span><span>27.99</span></div>
+          <div class="ob-row ask"><div class="bar" style="width:22%"></div><span class="price">67,462.00</span><span>2.1670</span><span>146.07</span></div>
+
+          <div class="ob-mid">67,455.75 <span>▲ +0.34%</span></div>
+
+          <div class="ob-row bid"><div class="bar" style="width:60%"></div><span class="price">67,449.50</span><span>1.9900</span><span>134.22</span></div>
+          <div class="ob-row bid"><div class="bar" style="width:38%"></div><span class="price">67,443.00</span><span>0.7210</span><span>48.63</span></div>
+          <div class="ob-row bid"><div class="bar" style="width:70%"></div><span class="price">67,436.25</span><span>3.1520</span><span>212.53</span></div>
+          <div class="ob-row bid"><div class="bar" style="width:28%"></div><span class="price">67,430.00</span><span>0.5540</span><span>37.34</span></div>
+        </div>
+
+        <p class="orderbook-caption">LIVE L3 MBO ORDER BOOK — BTC/USDT</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-label reveal">Core Services</div>
+    <h2 class="section-h2 reveal">What We<br>Deliver</h2>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-num">01</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 3v18h18M7 16l4-4 4 4 4-4" />
+        </svg>
+        <div class="service-title">Market Making</div>
+        <p class="service-desc">Continuous two-sided liquidity provision on both centralized (CEX) and decentralized (DEX) exchanges. Optimized spread management and inventory control at ultra-high frequency.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">02</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 8v4l3 3" />
+        </svg>
+        <div class="service-title">Best Execution</div>
+        <p class="service-desc">Intelligent, latency-optimized execution of large position changes with minimal market impact. Real-time analysis and slippage mitigation across fragmented liquidity venues.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-num">03</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+        <div class="service-title">Fund Optimization</div>
+        <p class="service-desc">Dynamic automated fund rebalancing with detailed PDF reporting. Continuous portfolio monitoring, attribution analysis, and risk-adjusted return optimization at machine speed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALGOSTAKES -->
+  <section id="algostakes">
+    <div class="algo-inner">
+      <div class="algo-vis reveal">
+        <div class="algo-ring ring1">
+          <div class="orbit-dot dot-top"></div>
+        </div>
+
+        <div class="algo-ring ring2">
+          <div class="orbit-dot dot-bottom"></div>
+        </div>
+
+        <div class="algo-ring ring3"></div>
+
+        <div class="algo-center">
+          <div class="algo-center-name">AlgoStakes®</div>
+          <div class="algo-center-sub">DHFT Platform</div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="section-label">AlgoStakes®</div>
+        <h2 class="section-h2">The Future of<br>Algorithmic<br>Trading</h2>
+
+        <p class="platform-desc">
+          AlgoStakes® is RR's flagship SaaS platform — an end-to-end environment for deep high-frequency trading research, simulation, and live deployment.
+          It integrates seamlessly with the proprietary order-book engine to give quant teams an unmatched edge.
+        </p>
+
+        <p class="platform-desc">
+          The platform may be licensed by external quantitative teams to develop and deploy their own strategies in collaboration with Rayleigh Research.
+        </p>
+
+        <div class="tech-pills">
+          <span class="pill">Scala</span>
+          <span class="pill">Python</span>
+          <span class="pill">R</span>
+          <span class="pill">C++</span>
+          <span class="pill">ML / Deep Learning</span>
+          <span class="pill">L3 MBO</span>
+          <span class="pill">CEX Integration</span>
+          <span class="pill">DEX Integration</span>
+          <span class="pill">PDF Reporting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREERS -->
+  <section id="careers">
+    <div class="careers-intro">
+      <div class="reveal">
+        <div class="section-label">Open Positions</div>
+        <h2 class="section-h2">Join the<br>Team</h2>
+      </div>
+
+      <p class="careers-desc reveal">
+        Rayleigh Research is seeking exceptional individuals to scale the platform and push the boundaries of high-frequency trading.
+        We operate at the intersection of quantitative finance, systems engineering, and cutting-edge design.
+      </p>
+    </div>
+
+    <div class="roles-grid">
+      <div class="role-card reveal">
+        <div class="role-type">Business</div>
+        <div class="role-title">Growth &amp; BD Lead</div>
+        <p class="role-desc">Highly motivated individuals ready to scale the project. Significant digital asset background and a strong understanding of trading technology is essential.</p>
+        <div class="role-skills">
+          <span class="role-skill">Digital Assets</span>
+          <span class="role-skill">Business Development</span>
+          <span class="role-skill">Fintech</span>
+        </div>
+      </div>
+
+      <div class="role-card reveal">
+        <div class="role-type">Research</div>
+        <div class="role-title">Quantitative Researcher</div>
+        <p class="role-desc">Quantitative researchers passionate about developing cutting-edge trading algorithms using the AlgoStakes® platform. Collaborative environment with RR's core team.</p>
+        <div class="role-skills">
+          <span class="role-skill">Scala</span>
+          <span class="role-skill">Python</span>
+          <span class="role-skill">R</span>
+          <span class="role-skill">C++</span>
+        </div>
+      </div>
+
+      <div class="role-card reveal">
+        <div class="role-type">Frontend</div>
+        <div class="role-title">Frontend Engineer</div>
+        <p class="role-desc">Skilled frontend engineers to rewrite the platform UI in collaboration with UX designers. Strong communication skills and a taste for high-performance, data-dense interfaces.</p>
+        <div class="role-skills">
+          <span class="role-skill">React / Vue</span>
+          <span class="role-skill">TypeScript</span>
+          <span class="role-skill">UX Collaboration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="reveal">
+      <div class="section-label contact-label">Get In Touch</div>
+      <h2 class="contact-h2">Ready to<br><em>Go Deep?</em></h2>
+      <p class="contact-sub">Request quant access to AlgoStakes® or get in touch for a demo. We look forward to hearing from serious teams and individuals.</p>
+      <a href="mailto:info@rayleigh.re" class="contact-email">info@rayleigh.re</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">RR Research</div>
+
+    <div class="footer-links">
+      <a href="#platform">Platform</a>
+      <a href="#services">Services</a>
+      <a href="#careers">Careers</a>
+    </div>
+
+    <div class="footer-copy">© 2026 Rayleigh Research. All rights reserved.</div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
